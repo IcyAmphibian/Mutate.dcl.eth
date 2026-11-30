@@ -1,0 +1,21 @@
+package-lock.json
+*.js
+node_modules
+bin/
+.DS_Store
+**/.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.editor
+
+# Creator Hub — holds a local connection token, do not commit
+.mcp.json
+
+# Creator Hub AI assistant — holds a local MCP token, do not commit
+.cursor/mcp.json
+
+# Reinstallable agent skills (see skills-lock.json) and local preview cache
+.agents/
+.claude/skills/
+dclcontext/
